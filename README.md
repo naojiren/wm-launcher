@@ -6,6 +6,10 @@
 
 > 本页按 [WM136](https://github.com/naojiren/wm-launcher/releases/tag/v0.1.0-wm136) 介绍。安装包约 **13.1 MiB**，已内置 32 位 ARM 中文语音模型。仓库 `main` 分支公开的应用源码为 **WM26**，需要使用下列新功能请下载 Release 中的 **`.apk`** 文件。
 
+![WM136 白天主页和夜晚设置页并排预览](docs/screenshots/wm136-day-night.png)
+
+*WM136 在 Android 6 模拟器中的界面。左侧为白天主页，右侧为夜晚设置页。车辆读数、播放信息和应用列表使用示例数据。*
+
 ## 安装与更新
 
 1. 在车机上安装 [WM-Home-wm136.apk](https://github.com/naojiren/wm-launcher/releases/download/v0.1.0-wm136/WM-Home-wm136.apk)。独立版包名为 `com.wmhome.launcher`，同签名旧版可覆盖升级。
